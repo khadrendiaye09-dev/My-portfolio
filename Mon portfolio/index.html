@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+</head>
+<body>
+      <header>
+        <h2>Mon portfolio</h2>
+        <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#cv">CV</a>
+        <a href="#travail">Travail</a>
+         <a href="#contact">Contact</a>
+        </nav>
+      </header>
+      <main>
+      <section id="accueil">
+        <h2>Bienvenue sur mon portfolio</h2>
+        <p>je suis un développeur web passionné par la création de sites web et applications.</p>
+      </section>
+       
+      
+      <section id="apropos">
+       <h2>A propos de moi</h2>
+         <img src="IMG_20260907_204459_423@-1382769075_012035.jpg" alt="Photo de profil" width="300">
+        <p>Je suis un développeur web avec une expérience dans la création de sites web modernes et réactifs. J'aime travailler sur des projets qui me permettent d'apprendre et de grandir en tant que développeur.</p>
+      </section>
+      
+      <section id="travail">
+        <h2>Mes travaux</h2>
+        
+         <table border="1">
+            <tr>
+                <th>Nom du projet</th>
+                <th>Description</th>
+                <th>Lien</th>
+            </tr>
+
+            <tr>
+                <td>Khadre221</td>
+                <td>Un site web basé sur la vente des parfums.</td>
+                <td><a href="https://khadre221-boutique.onrender.com/">Khadre221</a></td>
+            </tr>
+
+            <tr>
+                <td>Saveur mbour</td>
+                <td>Un site web pour un restaurant senegalais.</td>
+                <td><a href="restaurant.html">Saveur mbour</a></td>
+            </tr>
+
+            <tr>
+                <td>Portfolio</td>
+                <td>Présentation de mes compétences.</td>
+                <td><a href="#accueil">Voir mon portfolio</a></td>
+            </tr>
+        </table>
+      </section>
+      
+ <section id="cv">
+        <h2>Mon CV</h2>
+
+        <p>
+            <a href="6a11e27e-ac32-4452-b40c-62f5afd6cde3.pdf" download>
+                Télécharger mon CV
+            </a>
+        </p>
+        <h3>Présentation en video</h3>
+       
+         <iframe width="560" height="315" src="https://www.youtube.com/embed/VRki9vCBhWo?si=iq7jzwxI72fXmLuf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+   </section>
+
+   <section id="contact">
+        <h2>Contactez-moi</h2>
+      <form>
+      <label for="first-name">Name</label>
+     <input type="text" id="first-name" name="first-name" required> <br>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="exemple@gmail.com" required> 
+      <label for="message">Message</label> <br>
+        <textarea id="message" name="message"
+                  placeholder="Écrivez votre message ici"
+                  rows="4" required></textarea>
+                  <button type="submit">Envoyer</button>
+
+      </form>
+   </section>
+   </main>
+   <footer>
+        <p>&copy; 2024 Mon portfolio. Tous droits réservés.</p>
+    </footer>
+   
+
+    
+</body>
+</html>
